@@ -1,0 +1,79 @@
+{
+  "surum": 4,
+  "guncelleme": "2026-12-23",
+  "seriler": [
+    {
+      "id": "felsefe-tarihi",
+      "baslik": "Felsefe Tarihine Yolculuk",
+      "aciklama": "Milet'teki ilk sorudan yapay zekâ tartışmalarına, iki sunucunun sohbetiyle 8 bölümde Batı felsefesi.",
+      "tur": "Diyalog",
+      "eklenme": "2026-10-09",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Mitostan Logosa: Felsefenin Doğuşu",
+          "aciklama": "MÖ 600 civarında Milet'te sorulan \"Her şey neden yapılmıştır?\" sorusu ve Sokrates öncesi düşünürler.",
+          "dosya": "ses/felsefe-tarihi/bolum-01.m4a",
+          "sure": 1150,
+          "eklenme": "2026-10-09"
+        },
+        {
+          "id": "02",
+          "baslik": "Sokrates'ten Aristoteles'e",
+          "aciklama": "Sorularıyla Atina'yı rahatsız eden bir adam, onun öğrencisi Platon ve Platon'un öğrencisi Aristoteles.",
+          "dosya": "ses/felsefe-tarihi/bolum-02.m4a",
+          "sure": 1422,
+          "eklenme": "2026-10-09"
+        },
+        {
+          "id": "03",
+          "baslik": "Helenistik Çağ ve Ortaçağ",
+          "aciklama": "Mutluluğun peşindeki okullardan akıl ile imanı barıştırmaya çalışan büyük düşünürlere.",
+          "dosya": "ses/felsefe-tarihi/bolum-03.m4a",
+          "sure": 1553,
+          "eklenme": "2026-10-09"
+        },
+        {
+          "id": "04",
+          "baslik": "Descartes'tan Hume'a",
+          "aciklama": "Rönesans ve erken modern felsefe: akılcılar ile deneyciler arasındaki büyük tartışma.",
+          "dosya": "ses/felsefe-tarihi/bolum-04.m4a",
+          "sure": 777,
+          "eklenme": "2026-10-09"
+        },
+        {
+          "id": "05",
+          "baslik": "Kant'tan Marx'a",
+          "aciklama": "Aydınlanma'nın zirvesi: Kant, Alman idealizmi ve Marx.",
+          "dosya": "ses/felsefe-tarihi/bolum-05.m4a",
+          "sure": 784,
+          "eklenme": "2026-10-09"
+        },
+        {
+          "id": "06",
+          "baslik": "19. Yüzyıl: Schopenhauer'dan Darwin'e",
+          "aciklama": "Akla isyan ve fayda hesabı: Schopenhauer, Kierkegaard, Nietzsche, Bentham, Mill, Comte ve Darwin.",
+          "dosya": "ses/felsefe-tarihi/bolum-06.m4a",
+          "sure": 1649,
+          "eklenme": "2026-10-09"
+        },
+        {
+          "id": "07",
+          "baslik": "20. Yüzyıl: Analitik ve Kıta Felsefesi",
+          "aciklama": "İki yol: dili ve mantığı inceleyenler ile varoluşu ve deneyimi inceleyenler.",
+          "dosya": "ses/felsefe-tarihi/bolum-07.m4a",
+          "sure": 1235,
+          "eklenme": "2026-10-09"
+        },
+        {
+          "id": "08",
+          "baslik": "Günümüz: Zihin, Bilinç ve Yapay Zekâ",
+          "aciklama": "Dizinin son bölümü: zihin felsefesi, bilinç sorunu, etik ve yapay zekâ.",
+          "dosya": "ses/felsefe-tarihi/bolum-08.m4a",
+          "sure": 1757,
+          "eklenme": "2026-10-09"
+        }
+      ]
+    }
+  ]
+}
