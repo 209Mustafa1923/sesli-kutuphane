@@ -1,7 +1,64 @@
 {
-  "surum": 6,
-  "guncelleme": "2026-12-23",
+  "surum": 7,
+  "guncelleme": "2026-12-24",
   "seriler": [
+    {
+      "id": "islam-dusunce-tarihi",
+      "baslik": "İslam Düşünce Tarihi",
+      "aciklama": "Kelamın doğuşundan modern döneme İslam düşüncesinin ana akımlarını başlangıç seviyesinde anlatan 8 bölümlük sesli seri.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-24",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Kelam ve felsefenin doğuşu",
+          "aciklama": "Akıl ile vahiy arasındaki ilk büyük tartışmalar ve Mutezile, Eşarilik, Maturidilik.",
+          "dosya": "ses/islam-dusunce-tarihi/bolum-01.m4a",
+          "sure": 833,
+          "eklenme": "2026-12-24"
+        },
+        {
+          "id": "02",
+          "baslik": "Kindî, Fârâbî, İbn Sînâ",
+          "aciklama": "Yunan felsefesini Arapçaya taşıyan ve kendi sistemini kuran üç büyük filozof.",
+          "dosya": "ses/islam-dusunce-tarihi/bolum-02.m4a",
+          "sure": 1677,
+          "eklenme": "2026-12-24"
+        },
+        {
+          "id": "03",
+          "baslik": "Gazâlî ve filozofların eleştirisi",
+          "aciklama": "Gazâlî'nin Tehâfüt'ü, şüphe yolculuğu ve felsefeye yönelttiği eleştiriler.",
+          "dosya": "ses/islam-dusunce-tarihi/bolum-03.m4a",
+          "sure": 1642,
+          "eklenme": "2026-12-24"
+        },
+        {
+          "id": "04",
+          "baslik": "Endülüs'te felsefe",
+          "aciklama": "Endülüs'te İbn Bâcce, İbn Tufeyl ve İbn Rüşd'ün felsefesi ve Avrupa'ya etkisi.",
+          "dosya": "ses/islam-dusunce-tarihi/bolum-04.m4a",
+          "sure": 1224,
+          "eklenme": "2026-12-24"
+        },
+        {
+          "id": "05",
+          "baslik": "Tasavvuf, İbn Arabî, Mevlânâ",
+          "aciklama": "Tasavvufun doğuşu, İbn Arabî'nin düşüncesi ve Mevlânâ'nın aşk anlayışı.",
+          "dosya": "ses/islam-dusunce-tarihi/bolum-05.m4a",
+          "sure": 1446,
+          "eklenme": "2026-12-24"
+        },
+        {
+          "id": "06",
+          "baslik": "İbn Haldun ve Mukaddime",
+          "aciklama": "İbn Haldun'un umran ilmi, asabiyet kavramı ve devlet döngüsü.",
+          "dosya": "ses/islam-dusunce-tarihi/bolum-06.m4a",
+          "sure": 1314,
+          "eklenme": "2026-12-24"
+        }
+      ]
+    },
     {
       "id": "felsefe-tarihi",
       "baslik": "Felsefe Tarihine Yolculuk",
