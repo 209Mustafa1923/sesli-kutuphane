@@ -1,6 +1,6 @@
 /* Ağ-öncelikli: internet varsa hep en güncel dosya, yoksa önbellek.
    Ses dosyaları (ses/) SW'den geçmez — tarayıcı kendi aralıklı (range) isteğiyle çeker. */
-const SURUM = "gk-v8";
+const SURUM = "gk-v9";
 const KABUK = ["./", "index.html", "style.css", "app.js", "katalog.json", "manifest.webmanifest",
   "ikon/ikon.svg", "ikon/ikon-192.png", "fontlar/plex-latin-normal.woff2", "fontlar/plex-latin-ext-normal.woff2"];
 
