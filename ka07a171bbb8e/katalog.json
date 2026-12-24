@@ -1,5 +1,5 @@
 {
-  "surum": 9,
+  "surum": 10,
   "guncelleme": "2026-12-24",
   "seriler": [
     {
@@ -55,6 +55,14 @@
           "aciklama": "İbn Haldun'un umran ilmi, asabiyet kavramı ve devlet döngüsü.",
           "dosya": "ses/islam-dusunce-tarihi/bolum-06.m4a",
           "sure": 1314,
+          "eklenme": "2026-12-24"
+        },
+        {
+          "id": "07",
+          "baslik": "Osmanlı düşüncesi",
+          "aciklama": "Medreseden fetvâya, Osmanlı'da düşüncenin devamı ve değişimi.",
+          "dosya": "ses/islam-dusunce-tarihi/bolum-07.m4a",
+          "sure": 1248,
           "eklenme": "2026-12-24"
         }
       ]
