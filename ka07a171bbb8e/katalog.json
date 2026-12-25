@@ -1,7 +1,112 @@
 {
-  "surum": 11,
+  "surum": 12,
   "guncelleme": "2026-12-25",
   "seriler": [
+    {
+      "id": "amerika-tarihi",
+      "baslik": "Amerika Tarihi",
+      "aciklama": "Yerli halklardan günümüze Amerika Birleşik Devletleri'nin tarihini 12 bölümde anlatan sesli seri.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-25",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Yerli Amerika uygarlıkları",
+          "aciklama": "Kuzey Amerika halkları, Maya, Aztek ve İnka'ya kısa bağlam.",
+          "dosya": "ses/amerika-tarihi/bolum-01.m4a",
+          "sure": 1832,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "02",
+          "baslik": "Avrupa keşifleri ve kolonizasyon",
+          "aciklama": "Kolomb'dan Jamestown ve Plymouth'a Avrupa'nın Amerika'ya gelişi.",
+          "dosya": "ses/amerika-tarihi/bolum-02.m4a",
+          "sure": 1698,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "03",
+          "baslik": "On üç koloni: toplum, ekonomi, kölelik",
+          "aciklama": "Kolonilerin toplumu, ekonomisi ve kölelik düzeninin yerleşmesi.",
+          "dosya": "ses/amerika-tarihi/bolum-03.m4a",
+          "sure": 1505,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "04",
+          "baslik": "Bağımsızlık Savaşı",
+          "aciklama": "Vergi krizinden Yorktown'a ve Paris Antlaşması'na devrim yılları.",
+          "dosya": "ses/amerika-tarihi/bolum-04.m4a",
+          "sure": 1018,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "05",
+          "baslik": "Anayasa ve yeni cumhuriyet",
+          "aciklama": "Kurucu Babalar, Philadelphia Konvansiyonu ve federalizm.",
+          "dosya": "ses/amerika-tarihi/bolum-05.m4a",
+          "sure": 1541,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "06",
+          "baslik": "Batıya yayılma, Yerli sürgünleri, Meksika Savaşı",
+          "aciklama": "Manifest Destiny, Gözyaşı Yolu ve Meksika Savaşı.",
+          "dosya": "ses/amerika-tarihi/bolum-06.m4a",
+          "sure": 1588,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "07",
+          "baslik": "Kölelik krizi ve İç Savaş",
+          "aciklama": "Ayrılığa giden yol ve 1861-1865 İç Savaşı.",
+          "dosya": "ses/amerika-tarihi/bolum-07.m4a",
+          "sure": 1802,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "08",
+          "baslik": "Yeniden Yapılanma ve Yaldızlı Çağ",
+          "aciklama": "Savaş sonrası yeniden kuruluş, Jim Crow ve sanayi devleri.",
+          "dosya": "ses/amerika-tarihi/bolum-08.m4a",
+          "sure": 1435,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "09",
+          "baslik": "İlerlemeci dönem, I. Dünya Savaşı, Caz Çağı",
+          "aciklama": "Reformlar, savaş ve 1920'lerin Amerika'sı.",
+          "dosya": "ses/amerika-tarihi/bolum-09.m4a",
+          "sure": 1454,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "10",
+          "baslik": "Büyük Buhran, New Deal, II. Dünya Savaşı",
+          "aciklama": "Ekonomik çöküş, Roosevelt'in reformları ve dünya savaşı.",
+          "dosya": "ses/amerika-tarihi/bolum-10.m4a",
+          "sure": 1855,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "11",
+          "baslik": "Soğuk Savaş, sivil haklar hareketi, Vietnam",
+          "aciklama": "Süper güç rekabeti, eşitlik mücadelesi ve Vietnam.",
+          "dosya": "ses/amerika-tarihi/bolum-11.m4a",
+          "sure": 1786,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "12",
+          "baslik": "1980'lerden bugüne",
+          "aciklama": "Reagan'dan 11 Eylül'e ve günümüzün küresel Amerika'sı.",
+          "dosya": "ses/amerika-tarihi/bolum-12.m4a",
+          "sure": 1445,
+          "eklenme": "2026-12-25"
+        }
+      ]
+    },
     {
       "id": "dinler-tarihi",
       "baslik": "Dinler Tarihi",
