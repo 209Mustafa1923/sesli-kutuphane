@@ -1,7 +1,380 @@
 {
-  "surum": 10,
-  "guncelleme": "2026-12-24",
+  "surum": 11,
+  "guncelleme": "2026-12-25",
   "seriler": [
+    {
+      "id": "dinler-tarihi",
+      "baslik": "Dinler Tarihi",
+      "aciklama": "Dinin kökeninden büyük dünya dinlerine ve modern dünyadaki yerine tarafsız, karşılaştırmalı bir yolculuk.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-25",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Dinin Kökeni ve İlk İnançlar",
+          "aciklama": "Din nasıl doğdu, ilk insanlar neye inandı ve bu soru nasıl incelenir.",
+          "dosya": "ses/dinler-tarihi/bolum-01.m4a",
+          "sure": 1432,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "02",
+          "baslik": "Mezopotamya, Mısır ve Yunan Dinleri",
+          "aciklama": "Gılgamış'tan Osiris'e, Olimpos tanrılarından Roma'ya antik çok tanrılı dünya.",
+          "dosya": "ses/dinler-tarihi/bolum-02.m4a",
+          "sure": 1957,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "03",
+          "baslik": "Hint Dinleri",
+          "aciklama": "Hinduizm, Budizm ve Caynizm: karma, yeniden doğuş ve kurtuluş fikirleri.",
+          "dosya": "ses/dinler-tarihi/bolum-03.m4a",
+          "sure": 860,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "04",
+          "baslik": "Çin ve Japon Gelenekleri",
+          "aciklama": "Konfüçyüsçülük, Taoizm ve Şinto ile Doğu Asya'nın inanç dünyası.",
+          "dosya": "ses/dinler-tarihi/bolum-04.m4a",
+          "sure": 1539,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "05",
+          "baslik": "Zerdüştlük ve Yahudilik",
+          "aciklama": "İyilik-kötülük çatışmasından tek Tanrı inancına ve İbrahimî geleneğin başlangıcına.",
+          "dosya": "ses/dinler-tarihi/bolum-05.m4a",
+          "sure": 1030,
+          "eklenme": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "psikolojinin-dogusu",
+      "baslik": "Psikolojinin Doğuşu",
+      "aciklama": "Wundt'tan günümüze psikolojinin ana ekollerini ve kendi kendini sorgulayan bilim hâlini anlatan 8 bölümlük sesli seri.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-25",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Felsefeden deneysel psikolojiye",
+          "aciklama": "Wundt'un laboratuvarından William James'e: psikolojinin felsefeden ayrılıp bilim olması.",
+          "dosya": "ses/psikolojinin-dogusu/bolum-01.m4a",
+          "sure": 1149,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "02",
+          "baslik": "Freud ve psikanaliz",
+          "aciklama": "Bilinçdışı, rüyalar, savunma mekanizmaları ve psikanalizin kalıcı etkisi ile eleştirileri.",
+          "dosya": "ses/psikolojinin-dogusu/bolum-02.m4a",
+          "sure": 1371,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "03",
+          "baslik": "Jung ve Adler",
+          "aciklama": "Kolektif bilinçdışı ve arketipler ile aşağılık duygusu ve toplumsal ilgi: Freud'dan ayrılan iki yol.",
+          "dosya": "ses/psikolojinin-dogusu/bolum-03.m4a",
+          "sure": 1685,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "04",
+          "baslik": "Davranışçılık: Pavlov, Watson, Skinner",
+          "aciklama": "Koşullanma, pekiştirme ve davranışı ölçülebilir bilim yapma iddiası.",
+          "dosya": "ses/psikolojinin-dogusu/bolum-04.m4a",
+          "sure": 1581,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "05",
+          "baslik": "Gestalt ve gelişim",
+          "aciklama": "Bütünlük ilkesi, Piaget'nin evreleri, Vygotsky'nin toplumsal öğrenmesi ve bağlanma.",
+          "dosya": "ses/psikolojinin-dogusu/bolum-05.m4a",
+          "sure": 1544,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "06",
+          "baslik": "Hümanistik psikoloji",
+          "aciklama": "Maslow, Rogers ve Frankl: büyüme, kabul ve anlam arayışı.",
+          "dosya": "ses/psikolojinin-dogusu/bolum-06.m4a",
+          "sure": 1377,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "07",
+          "baslik": "Bilişsel devrim",
+          "aciklama": "Zihnin bilgi işleme sistemi olarak incelenmesi: dikkat, bellek ve bilişsel terapi.",
+          "dosya": "ses/psikolojinin-dogusu/bolum-07.m4a",
+          "sure": 1500,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "08",
+          "baslik": "Günümüz",
+          "aciklama": "Kahneman, pozitif psikoloji, nörobilim ve tekrarlama krizi: bilimin kendini sorgulaması.",
+          "dosya": "ses/psikolojinin-dogusu/bolum-08.m4a",
+          "sure": 1153,
+          "eklenme": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "mantik-ve-dusunme-hatalari",
+      "baslik": "Mantık ve Düşünme Hataları",
+      "aciklama": "Mantığın temellerinden bilişsel yanlılıklara, istatistikten günlük hayattaki eleştirel düşünmeye uzanan 8 bölümlük başlangıç seviyesi sesli seri.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-25",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Mantığa Giriş",
+          "aciklama": "Mantığın ne olduğunu, önerme ve çıkarımı, tümdengelim ile tümevarımı günlük örneklerle tanıtır.",
+          "dosya": "ses/mantik-ve-dusunme-hatalari/bolum-01.m4a",
+          "sure": 1486,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "02",
+          "baslik": "Aristoteles ve Kıyas",
+          "aciklama": "Aristoteles'in kıyas mantığını, yapısını ve sınırlarını anlatır.",
+          "dosya": "ses/mantik-ve-dusunme-hatalari/bolum-02.m4a",
+          "sure": 1385,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "03",
+          "baslik": "Geçerlilik, Sağlamlık, Formel Safsatalar",
+          "aciklama": "Geçerli ile sağlam argüman farkını ve biçimsel çıkarım hatalarını açıklar.",
+          "dosya": "ses/mantik-ve-dusunme-hatalari/bolum-03.m4a",
+          "sure": 1775,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "04",
+          "baslik": "İnformel Safsatalar I: Kişi ve Otorite",
+          "aciklama": "Kişiye saldırı, otoriteye ve kalabalığa başvuru gibi safsataları örneklerle işler.",
+          "dosya": "ses/mantik-ve-dusunme-hatalari/bolum-04.m4a",
+          "sure": 957,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "05",
+          "baslik": "İnformel Safsatalar II: Kapsam, Neden",
+          "aciklama": "Genelleme, yanlış ikilem, neden-sonuç ve dolambaçlı akıl yürütme hatalarını anlatır.",
+          "dosya": "ses/mantik-ve-dusunme-hatalari/bolum-05.m4a",
+          "sure": 1563,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "06",
+          "baslik": "Bilişsel Yanlılıklar",
+          "aciklama": "Zihnin sistematik hatalarını ve onlara karşı pratik savunma yollarını tanıtır.",
+          "dosya": "ses/mantik-ve-dusunme-hatalari/bolum-06.m4a",
+          "sure": 1603,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "07",
+          "baslik": "İstatistik ve Haber Okuryazarlığı",
+          "aciklama": "Sayıları, grafikleri ve haberleri eleştirel okumanın yöntemlerini gösterir.",
+          "dosya": "ses/mantik-ve-dusunme-hatalari/bolum-07.m4a",
+          "sure": 1674,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "08",
+          "baslik": "Eleştirel Düşünme Araç Kutusu",
+          "aciklama": "Serinin tamamını iş, aile, reklam ve sosyal medyada kullanılabilir bir araç kutusuna dönüştürür.",
+          "dosya": "ses/mantik-ve-dusunme-hatalari/bolum-08.m4a",
+          "sure": 1122,
+          "eklenme": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "bilim-tarihi",
+      "baslik": "Bilim Tarihi",
+      "aciklama": "Mezopotamya'dan kuantuma, bilimin 8 bölümde hikâyesi.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-25",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Mezopotamya, Mısır ve Yunan'da Bilimin Doğuşu",
+          "aciklama": "Kil tabletlerdeki gökyüzü kayıtlarından Yunan doğa felsefesine bilimin ilk adımları.",
+          "dosya": "ses/bilim-tarihi/bolum-01.m4a",
+          "sure": 1421,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "02",
+          "baslik": "İslam Dünyasında Bilim",
+          "aciklama": "Beytülhikme'den İbn Heysem'e, Harezmî'den İbn Sina'ya İslam dünyasının bilimsel mirası.",
+          "dosya": "ses/bilim-tarihi/bolum-02.m4a",
+          "sure": 984,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "03",
+          "baslik": "Kopernik, Galileo ve Kepler",
+          "aciklama": "Dünya'yı evrenin merkezinden alan bilimsel devrimin üç büyük ismi.",
+          "dosya": "ses/bilim-tarihi/bolum-03.m4a",
+          "sure": 1276,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "04",
+          "baslik": "Newton ve Klasik Fizik",
+          "aciklama": "Newton'un hareket yasaları ve evrensel çekimle gökyüzü ile yeryüzünün birleşmesi.",
+          "dosya": "ses/bilim-tarihi/bolum-04.m4a",
+          "sure": 1269,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "05",
+          "baslik": "Kimya ve Elektrik",
+          "aciklama": "Simyadan modern kimyaya, elektriğin keşfinden elektromanyetizmaya uzanan yol.",
+          "dosya": "ses/bilim-tarihi/bolum-05.m4a",
+          "sure": 1612,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "06",
+          "baslik": "Darwin ve Biyoloji",
+          "aciklama": "Canlıların tarihini değiştiren evrim kuramı ve genetiğin doğuşu.",
+          "dosya": "ses/bilim-tarihi/bolum-06.m4a",
+          "sure": 1653,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "07",
+          "baslik": "Einstein ve Görelilik",
+          "aciklama": "Zamanı, uzayı ve kütleçekimi yeniden tanımlayan özel ve genel görelilik.",
+          "dosya": "ses/bilim-tarihi/bolum-07.m4a",
+          "sure": 1425,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "08",
+          "baslik": "Kuantum ve Günümüz",
+          "aciklama": "Kuantum mekaniği, DNA, bilgisayar ve Büyük Patlama ile bugünün açık soruları.",
+          "dosya": "ses/bilim-tarihi/bolum-08.m4a",
+          "sure": 1485,
+          "eklenme": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "yunan-tarihi",
+      "baslik": "Yunan Tarihi",
+      "aciklama": "Minos ve Miken'den 2025'e Yunan tarihi; Türk-Yunan konularında dengeli anlatım. 12 bölüm, uzun sesli özet.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-25",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Minos, Miken, Karanlık Çağ ve Homeros",
+          "aciklama": "Girit'teki Minos sarayları, Miken dünyası, Truva geleneği, Bronz Çağı çöküşü, Karanlık Çağ ve Homeros.",
+          "dosya": "ses/yunan-tarihi/bolum-01.m4a",
+          "sure": 1030,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "02",
+          "baslik": "Kolonizasyon ve Polis",
+          "aciklama": "Akdeniz ve Karadeniz'e yayılan kolonizasyon, polis fikri, tiranlar, yazı ve para.",
+          "dosya": "ses/yunan-tarihi/bolum-02.m4a",
+          "sure": 1068,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "03",
+          "baslik": "Sparta ve Atina",
+          "aciklama": "Sparta'nın askerî düzeni ve helotlar; Atina'da Solon'dan Kleisthenes'e demokrasinin doğuşu.",
+          "dosya": "ses/yunan-tarihi/bolum-03.m4a",
+          "sure": 1328,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "04",
+          "baslik": "Pers Savaşları",
+          "aciklama": "İyonya ayaklanması, Marathon, Thermopylai, Salamis ve Plataia.",
+          "dosya": "ses/yunan-tarihi/bolum-04.m4a",
+          "sure": 767,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "05",
+          "baslik": "Perikles'in Atina'sı",
+          "aciklama": "Delos Birliği, Atina imparatorluğu, Perikles dönemi, demokrasi ve Parthenon.",
+          "dosya": "ses/yunan-tarihi/bolum-05.m4a",
+          "sure": 1475,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "06",
+          "baslik": "Peloponez Savaşı ve 4. Yüzyıl",
+          "aciklama": "Peloponez Savaşı, Sicilya seferi, Atina'nın yenilgisi ve 4. yüzyılın bunalımı.",
+          "dosya": "ses/yunan-tarihi/bolum-06.m4a",
+          "sure": 1902,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "07",
+          "baslik": "Makedonya ve İskender",
+          "aciklama": "II. Philippos'un Makedonyası, İskender'in seferleri ve imparatorluğun bölünmesi.",
+          "dosya": "ses/yunan-tarihi/bolum-07.m4a",
+          "sure": 1584,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "08",
+          "baslik": "Helenistik Krallıklar ve Roma Fethi",
+          "aciklama": "Ptolemaios, Seleukos ve Antigonos krallıkları, Helenistik bilim ve Roma'nın fethi.",
+          "dosya": "ses/yunan-tarihi/bolum-08.m4a",
+          "sure": 1563,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "09",
+          "baslik": "Roma ve Bizans Dönemi Yunanistan",
+          "aciklama": "Roma yönetiminde Yunanistan, Hristiyanlık, Bizans, Slav yerleşimi, 1204 ve Mistra.",
+          "dosya": "ses/yunan-tarihi/bolum-09.m4a",
+          "sure": 1421,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "10",
+          "baslik": "Osmanlı Yönetimi ve 1821",
+          "aciklama": "Osmanlı yönetimi, millet sistemi, Fenerliler, Filiki Eteria ve 1821 ayaklanması.",
+          "dosya": "ses/yunan-tarihi/bolum-10.m4a",
+          "sure": 855,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "11",
+          "baslik": "Megali İdea ve 1922 Mübadelesi",
+          "aciklama": "Megali İdea, 1897, Balkan Savaşları, 1919-22 savaşı, Lozan ve nüfus mübadelesi.",
+          "dosya": "ses/yunan-tarihi/bolum-11.m4a",
+          "sure": 1511,
+          "eklenme": "2026-12-25"
+        },
+        {
+          "id": "12",
+          "baslik": "İşgal, İç Savaş, Cunta ve Borç Krizi",
+          "aciklama": "Metaksas, 1940 işgali, iç savaş, Kıbrıs ve 1974, cunta, Avrupa üyeliği ve borç krizi (2025'e kadar).",
+          "dosya": "ses/yunan-tarihi/bolum-12.m4a",
+          "sure": 1514,
+          "eklenme": "2026-12-25"
+        }
+      ]
+    },
     {
       "id": "islam-dusunce-tarihi",
       "baslik": "İslam Düşünce Tarihi",
@@ -64,6 +437,14 @@
           "dosya": "ses/islam-dusunce-tarihi/bolum-07.m4a",
           "sure": 1248,
           "eklenme": "2026-12-24"
+        },
+        {
+          "id": "08",
+          "baslik": "Modern dönemde İslam düşüncesi",
+          "aciklama": "19. yüzyıldan bugüne ıslahat, yeniden yorum ve eleştirel yaklaşımlar.",
+          "dosya": "ses/islam-dusunce-tarihi/bolum-08.m4a",
+          "sure": 1111,
+          "eklenme": "2026-12-25"
         }
       ]
     },
