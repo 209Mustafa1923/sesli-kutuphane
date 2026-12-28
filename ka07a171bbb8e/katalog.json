@@ -1,7 +1,653 @@
 {
-  "surum": 13,
+  "surum": 14,
   "guncelleme": "2026-12-28",
   "seriler": [
+    {
+      "id": "avrupa-tarihi",
+      "baslik": "Avrupa Tarihi",
+      "aciklama": "Roma sonrasından Avrupa Birliği'ne kıtanın tarihi: Franklar, feodalizm, Rönesans, Reform, devrimler, dünya savaşları ve bütünleşme.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-28",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Roma sonrası, Franklar ve Şarlman",
+          "aciklama": "Roma'nın çöküşünden sonra Batı Avrupa'nın yeniden kuruluşu, Franklar ve Şarlman'ın imparatorluğu.",
+          "dosya": "ses/avrupa-tarihi/bolum-01.m4a",
+          "sure": 1666,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "02",
+          "baslik": "Feodalizm ve Ortaçağ toplumu",
+          "aciklama": "Derebeylik, köylülük, şövalyelik, şehirler ve Ortaçağ gündelik hayatı.",
+          "dosya": "ses/avrupa-tarihi/bolum-02.m4a",
+          "sure": 1041,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "03",
+          "baslik": "Kilise ile imparator ve Haçlı Seferleri",
+          "aciklama": "Papalık-imparatorluk çekişmesi, Canossa, Haçlı Seferleri ve etkileri.",
+          "dosya": "ses/avrupa-tarihi/bolum-03.m4a",
+          "sure": 1631,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "04",
+          "baslik": "Kara Ölüm ve geç Ortaçağ krizleri",
+          "aciklama": "Veba, Yüzyıl Savaşları, köylü ayaklanmaları ve Ortaçağ düzeninin sarsılışı.",
+          "dosya": "ses/avrupa-tarihi/bolum-04.m4a",
+          "sure": 928,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "05",
+          "baslik": "Rönesans",
+          "aciklama": "İtalyan şehir devletlerinden Avrupa'ya yayılan Rönesans, hümanizm ve matbaa.",
+          "dosya": "ses/avrupa-tarihi/bolum-05.m4a",
+          "sure": 1379,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "06",
+          "baslik": "Coğrafi keşifler",
+          "aciklama": "Portekiz ve İspanya'nın denizaşırı seferleri, Yeni Dünya ve küresel ticaret.",
+          "dosya": "ses/avrupa-tarihi/bolum-06.m4a",
+          "sure": 1496,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "07",
+          "baslik": "Reform ve din savaşları",
+          "aciklama": "Luther, Calvin, Karşı Reform ve Otuz Yıl Savaşları.",
+          "dosya": "ses/avrupa-tarihi/bolum-07.m4a",
+          "sure": 985,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "08",
+          "baslik": "Mutlak monarşiler",
+          "aciklama": "XIV. Louis'nin Fransa'sı, Habsburglar, Prusya, Rusya ve güç dengesi.",
+          "dosya": "ses/avrupa-tarihi/bolum-08.m4a",
+          "sure": 1410,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "09",
+          "baslik": "Bilim Devrimi ve Aydınlanma",
+          "aciklama": "Kopernik'ten Newton'a bilim ve Aydınlanma düşüncesi.",
+          "dosya": "ses/avrupa-tarihi/bolum-09.m4a",
+          "sure": 1003,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "10",
+          "baslik": "Fransız Devrimi ve Napolyon",
+          "aciklama": "1789 Devrimi, Terör dönemi, Napolyon'un imparatorluğu ve Viyana Kongresi.",
+          "dosya": "ses/avrupa-tarihi/bolum-10.m4a",
+          "sure": 1237,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "11",
+          "baslik": "Milliyetçilik ve sömürgecilik (1815-1914)",
+          "aciklama": "Sanayi Devrimi, 1848, İtalya ve Almanya'nın birliği, emperyalizm.",
+          "dosya": "ses/avrupa-tarihi/bolum-11.m4a",
+          "sure": 1240,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "12",
+          "baslik": "I. Dünya Savaşı ve savaşlar arası dönem",
+          "aciklama": "Büyük Savaş, Rus Devrimi, Versay ve faşizmin yükselişi.",
+          "dosya": "ses/avrupa-tarihi/bolum-12.m4a",
+          "sure": 1066,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "13",
+          "baslik": "II. Dünya Savaşı ve Holokost",
+          "aciklama": "Savaşın seyri, işgaller, Holokost ve savaşın bilançosu.",
+          "dosya": "ses/avrupa-tarihi/bolum-13.m4a",
+          "sure": 938,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "14",
+          "baslik": "Soğuk Savaş'tan Avrupa Birliği'ne",
+          "aciklama": "Bölünmüş Avrupa, 1989 ve Avrupa Birliği'nin kuruluşu ve sınavları.",
+          "dosya": "ses/avrupa-tarihi/bolum-14.m4a",
+          "sure": 818,
+          "eklenme": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "misir-tarihi",
+      "baslik": "Mısır Tarihi",
+      "aciklama": "Nil kıyısındaki ilk devletlerden 2025'e, Mısır'ın beş bin yıllık hikâyesini anlatan 12 bölümlük sesli seri.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-28",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Nil ve Eski Krallık",
+          "aciklama": "Nil'in armağanı, hanedan öncesi dönem, Narmer ve birleşme, piramitler ve Eski Krallık.",
+          "dosya": "ses/misir-tarihi/bolum-01.m4a",
+          "sure": 1582,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "02",
+          "baslik": "Orta Krallık ve Hiksoslar",
+          "aciklama": "Birinci Ara Dönem, Orta Krallık'ın kuruluşu, Hiksosların gelişi.",
+          "dosya": "ses/misir-tarihi/bolum-02.m4a",
+          "sure": 1864,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "03",
+          "baslik": "Yeni Krallık I: İmparatorluğun Kuruluşu",
+          "aciklama": "Ahmose'nin Hiksosları kovması, Hatşepsut, III. Thutmose ve imparatorluk.",
+          "dosya": "ses/misir-tarihi/bolum-03.m4a",
+          "sure": 1544,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "04",
+          "baslik": "Yeni Krallık II: Akhenaton ve Ramses",
+          "aciklama": "Akhenaton'un Aton devrimi, Tutankhamon, II. Ramses ve Deniz Kavimleri.",
+          "dosya": "ses/misir-tarihi/bolum-04.m4a",
+          "sure": 1457,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "05",
+          "baslik": "Geç Dönem: Libyalılar, Kuşlular, Persler",
+          "aciklama": "Libyalı ve Nubyalı hanedanlar, Asur istilası, Sais dönemi ve Pers egemenliği.",
+          "dosya": "ses/misir-tarihi/bolum-05.m4a",
+          "sure": 1179,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "06",
+          "baslik": "Ptolemaioslar ve Kleopatra",
+          "aciklama": "İskender'in gelişi, İskenderiye, Ptolemaios hanedanı ve VII. Kleopatra.",
+          "dosya": "ses/misir-tarihi/bolum-06.m4a",
+          "sure": 1237,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "07",
+          "baslik": "Roma, Bizans ve İslam Fethi",
+          "aciklama": "Roma ve Bizans Mısırı, Hıristiyanlık, çöl keşişleri ve Arapların fethi.",
+          "dosya": "ses/misir-tarihi/bolum-07.m4a",
+          "sure": 1538,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "08",
+          "baslik": "Tolunoğulları, Fatımiler ve Eyyubiler",
+          "aciklama": "Kahire'nin doğuşu, Fatımi Halifeliği, Selahaddin ve Eyyubi devleti.",
+          "dosya": "ses/misir-tarihi/bolum-08.m4a",
+          "sure": 1603,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "09",
+          "baslik": "Memlükler",
+          "aciklama": "Köle askerlerden sultanlığa, Ayn Calut, Baybars ve Memlük düzeni.",
+          "dosya": "ses/misir-tarihi/bolum-09.m4a",
+          "sure": 1483,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "10",
+          "baslik": "Osmanlı Mısırı, Napolyon ve Mehmed Ali",
+          "aciklama": "Osmanlı eyaleti Mısır, Napolyon'un işgali ve Kavalalı Mehmed Ali'nin modern devleti.",
+          "dosya": "ses/misir-tarihi/bolum-10.m4a",
+          "sure": 1545,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "11",
+          "baslik": "Süveyş'ten Nasır'a: İşgal ve 1952 Devrimi",
+          "aciklama": "Süveyş Kanalı, borç krizi, İngiliz işgali, krallık dönemi ve Hür Subaylar.",
+          "dosya": "ses/misir-tarihi/bolum-11.m4a",
+          "sure": 1809,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "12",
+          "baslik": "Sedat'tan Sisi'ye: Tahrir ve Bugünün Mısır'ı",
+          "aciklama": "Sedat, Kamp David, Mübarek, 2011 Tahrir devrimi, Mursi ve Sisi dönemi.",
+          "dosya": "ses/misir-tarihi/bolum-12.m4a",
+          "sure": 1562,
+          "eklenme": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "iran-tarihi",
+      "baslik": "İran Tarihi",
+      "aciklama": "Elam ve Medlerden 1979 Devrimi'ne, İran'ın dört bin yıllık hikâyesini anlatan 12 bölümlük sesli seri.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-28",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Elam ve Medler",
+          "aciklama": "İran platosunun ilk uygarlıkları: Elam, Medler ve Pers kavminin yükselişi.",
+          "dosya": "ses/iran-tarihi/bolum-01.m4a",
+          "sure": 1002,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "02",
+          "baslik": "Ahameniş İmparatorluğu",
+          "aciklama": "Kiros ve Darius'un kurduğu dünya imparatorluğu, satraplık düzeni ve Persepolis.",
+          "dosya": "ses/iran-tarihi/bolum-02.m4a",
+          "sure": 1482,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "03",
+          "baslik": "Zerdüştlük",
+          "aciklama": "İran'ın eski dini, Zerdüşt'ün öğretisi ve sonraki dinlere etkisi.",
+          "dosya": "ses/iran-tarihi/bolum-03.m4a",
+          "sure": 1913,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "04",
+          "baslik": "İskender, Selevkoslar, Partlar",
+          "aciklama": "Makedon fethi, Helenistik dönem ve Part İmparatorluğu.",
+          "dosya": "ses/iran-tarihi/bolum-04.m4a",
+          "sure": 1072,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "05",
+          "baslik": "Sasaniler, Roma ve Bizans",
+          "aciklama": "Sasani devleti, Zerdüşt devlet kilisesi ve Roma/Bizans ile asırlık rekabet.",
+          "dosya": "ses/iran-tarihi/bolum-05.m4a",
+          "sure": 2048,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "06",
+          "baslik": "Arap fethi, İslamlaşma, Fars dilinin yeniden doğuşu",
+          "aciklama": "Sasani çöküşü, İran'ın İslamlaşması ve Firdevsî'nin Şehname'si.",
+          "dosya": "ses/iran-tarihi/bolum-06.m4a",
+          "sure": 1407,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "07",
+          "baslik": "Samaniler, Büveyhiler, Selçuklular",
+          "aciklama": "Fars-Türk ortak çağı: Samaniler, Gazneliler, Büveyhiler ve Büyük Selçuklular.",
+          "dosya": "ses/iran-tarihi/bolum-07.m4a",
+          "sure": 1413,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "08",
+          "baslik": "Moğollar, İlhanlılar, Timur",
+          "aciklama": "Moğol yıkımı, İlhanlı devleti ve Timur'un fetihleri.",
+          "dosya": "ses/iran-tarihi/bolum-08.m4a",
+          "sure": 1677,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "09",
+          "baslik": "Safeviler ve Osmanlı rekabeti",
+          "aciklama": "Şiiliğin resmîleşmesi, Çaldıran ve iki devlet arasındaki uzun rekabet.",
+          "dosya": "ses/iran-tarihi/bolum-09.m4a",
+          "sure": 1421,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "10",
+          "baslik": "Afşarlar, Zendler, Kaçarlar",
+          "aciklama": "Nadir Şah'tan Kaçarlara: yabancı müdahale, Türkmençay ve tütün isyanı.",
+          "dosya": "ses/iran-tarihi/bolum-10.m4a",
+          "sure": 1158,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "11",
+          "baslik": "Meşrutiyet ve Pehlevi dönemi",
+          "aciklama": "1906 Meşrutiyeti, petrol, Musaddık, 1953 ve Beyaz Devrim.",
+          "dosya": "ses/iran-tarihi/bolum-11.m4a",
+          "sure": 1535,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "12",
+          "baslik": "1979 Devrimi ve İslam Cumhuriyeti",
+          "aciklama": "Devrimin kökenleri, İslam Cumhuriyeti'nin kuruluşu, savaş ve sonrası.",
+          "dosya": "ses/iran-tarihi/bolum-12.m4a",
+          "sure": 1482,
+          "eklenme": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "hint-tarihi",
+      "baslik": "Hint Tarihi",
+      "aciklama": "İndus uygarlığından bugünün Hindistan'ına 12 bölümlük sesli tarih serisi.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-28",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "İndus (Harappa) Uygarlığı",
+          "aciklama": "Mehrgarh'tan Harappa ve Mohenjo-daro'ya şehir uygarlığı, ticaret, çözülememiş yazı ve gerileme tartışması.",
+          "dosya": "ses/hint-tarihi/bolum-01.m4a",
+          "sure": 1654,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "02",
+          "baslik": "Veda Dönemi, Ari Göçü Tartışması ve Varna Düzeni",
+          "aciklama": "Rigveda, Ari göçü ve yerlilik tartışması, varna düzeninin oluşumu.",
+          "dosya": "ses/hint-tarihi/bolum-02.m4a",
+          "sure": 1348,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "03",
+          "baslik": "Mahacanapadalar, Buda, Mahavira ve Upanişadlar",
+          "aciklama": "On altı krallık, Magadha'nın yükselişi, Buda, Mahavira ve Upanişadlar.",
+          "dosya": "ses/hint-tarihi/bolum-03.m4a",
+          "sure": 1011,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "04",
+          "baslik": "Maurya İmparatorluğu: Çandragupta, Kautilya ve Aşoka",
+          "aciklama": "Çandragupta, Kautilya, Aşoka'nın Kalinga'sı ve dhamma politikası.",
+          "dosya": "ses/hint-tarihi/bolum-04.m4a",
+          "sure": 901,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "05",
+          "baslik": "Maurya Sonrası: Hint-Yunanlar, Kuşanlar, Satavahanalar ve İpek Yolu",
+          "aciklama": "Hint-Yunanlar, Kuşanlar, Satavahanalar, Roma ticareti ve İpek Yolu.",
+          "dosya": "ses/hint-tarihi/bolum-05.m4a",
+          "sure": 1042,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "06",
+          "baslik": "Gupta Altın Çağı ve Harşa",
+          "aciklama": "Gupta altın çağı, bilim ve sanat, Hun akınları, Harşa ve Xuanzang.",
+          "dosya": "ses/hint-tarihi/bolum-06.m4a",
+          "sure": 1536,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "07",
+          "baslik": "Güney Hindistan, Çola Donanması ve Güneydoğu Asya'ya Uzanan Hint Kültürü",
+          "aciklama": "Pallava, Çalukya ve Çola; deniz ticareti ve Güneydoğu Asya'ya yayılan Hint kültürü.",
+          "dosya": "ses/hint-tarihi/bolum-07.m4a",
+          "sure": 1447,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "08",
+          "baslik": "İslam'ın Gelişi, Delhi Sultanlığı ve Vijayanagara",
+          "aciklama": "Sind 711, Gazneliler, Delhi Sultanlığı ve Vijayanagara.",
+          "dosya": "ses/hint-tarihi/bolum-08.m4a",
+          "sure": 1252,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "09",
+          "baslik": "Babür İmparatorluğu I: Babür, Hümayun ve Ekber",
+          "aciklama": "Babür, Hümayun, Şir Şah ve Ekber dönemi.",
+          "dosya": "ses/hint-tarihi/bolum-09.m4a",
+          "sure": 1188,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "10",
+          "baslik": "Babür İmparatorluğu II: Cihangir'den Evrengzib'e, Çöküş, Marathalar ve Sihler",
+          "aciklama": "Cihangir'den Evrengzib'e, Marathalar, Sihler, Nadir Şah ve çöküş.",
+          "dosya": "ses/hint-tarihi/bolum-10.m4a",
+          "sure": 1108,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "11",
+          "baslik": "Avrupalılar, Doğu Hindistan Şirketi, 1857 ve Britanya Racı; Ulusal Kongre'den Gandi'ye",
+          "aciklama": "Avrupalılar, Doğu Hindistan Şirketi, 1857, Britanya Racı, Kongre ve Gandi.",
+          "dosya": "ses/hint-tarihi/bolum-11.m4a",
+          "sure": 1334,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "12",
+          "baslik": "Bağımsızlık, Bölünme ve Bugünün Hindistanı",
+          "aciklama": "1947 bağımsızlığı ve bölünme, Keşmir, savaşlar, nükleer güç, 1991 reformları ve bugünün Hindistan'ı.",
+          "dosya": "ses/hint-tarihi/bolum-12.m4a",
+          "sure": 1010,
+          "eklenme": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "cin-tarihi",
+      "baslik": "Çin Tarihi",
+      "aciklama": "Sarı Irmak uygarlığından günümüz Çin'ine, hanedanlar, düşünce okulları, imparatorluğun çöküşü ve modern Çin'in doğuşunu anlatan 12 bölümlük sesli seri.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-28",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Sarı Irmak uygarlığı, Şang ve Zhou",
+          "aciklama": "Neolitik köylerden Şang bronzuna ve Zhou'nun Gök'ün Mandası fikrine, Bahar-Sonbahar dönemine kadar Çin uygarlığının kökleri.",
+          "dosya": "ses/cin-tarihi/bolum-01.m4a",
+          "sure": 1643,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "02",
+          "baslik": "Konfüçyüs, Lao Zi ve Yüz Düşünce Okulu; Savaşan Devletler",
+          "aciklama": "Çin düşüncesinin kurucu okulları ve yedi devletin birbirini yuttuğu Savaşan Devletler çağı.",
+          "dosya": "ses/cin-tarihi/bolum-02.m4a",
+          "sure": 1462,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "03",
+          "baslik": "Qin birliği ve Han hanedanı, İpek Yolu",
+          "aciklama": "İlk imparator Qin Shi Huang'dan Han'ın Konfüçyüsçü devletine, Zhang Qian'dan İpek Yolu'na.",
+          "dosya": "ses/cin-tarihi/bolum-03.m4a",
+          "sure": 1681,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "04",
+          "baslik": "Bölünme dönemi, Budizm'in gelişi, Sui",
+          "aciklama": "Üç Krallık'tan Beş Barbar çağına, Budizm'in yayılışı ve Sui'nin yeniden birleştirmesi.",
+          "dosya": "ses/cin-tarihi/bolum-04.m4a",
+          "sure": 1618,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "05",
+          "baslik": "Tang: altın çağ",
+          "aciklama": "Chang'an'ın kozmopolit dünyası, Wu Zetian, Li Bai, An Lushan isyanı ve Gök Türklerle ilişkiler.",
+          "dosya": "ses/cin-tarihi/bolum-05.m4a",
+          "sure": 1511,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "06",
+          "baslik": "Song: ekonomi, teknoloji, Neo-Konfüçyüsçülük",
+          "aciklama": "Barut, pusula, matbaa ve kağıt paranın çağı; sınav bürokrasisi ve Zhu Xi'nin felsefesi.",
+          "dosya": "ses/cin-tarihi/bolum-06.m4a",
+          "sure": 1499,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "07",
+          "baslik": "Moğol Yuan hanedanı",
+          "aciklama": "Cengiz Han'ın akınlarından Kubilay'ın Yuan'ına, dört sınıflı toplumdan Kızıl Türban isyanlarına.",
+          "dosya": "ses/cin-tarihi/bolum-07.m4a",
+          "sure": 1071,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "08",
+          "baslik": "Ming: Zheng He, Yasak Şehir, Büyük Duvar",
+          "aciklama": "Hongwu'dan Yongle'ye, hazine seferlerinden deniz yasağına, Yasak Şehir'den 1644'e.",
+          "dosya": "ses/cin-tarihi/bolum-08.m4a",
+          "sure": 1299,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "09",
+          "baslik": "Qing hanedanı",
+          "aciklama": "Mançu fethi, Kangxi-Qianlong zirvesi, Doğu Türkistan'ın ilhakı ve imparatorluğun kırılganlıkları.",
+          "dosya": "ses/cin-tarihi/bolum-09.m4a",
+          "sure": 1646,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "10",
+          "baslik": "Afyon Savaşları, Taiping, \"aşağılanma yüzyılı\"",
+          "aciklama": "Eşitsiz antlaşmalar, Taiping isyanı, Çin-Japon Savaşı, Boxer ve 1911 devrimi.",
+          "dosya": "ses/cin-tarihi/bolum-10.m4a",
+          "sure": 1443,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "11",
+          "baslik": "Cumhuriyet, iç savaş, Mao dönemi",
+          "aciklama": "Savaş beyleri, KMT-KKP mücadelesi, Japon işgali, 1949, İleri Atılış ve Kültür Devrimi.",
+          "dosya": "ses/cin-tarihi/bolum-11.m4a",
+          "sure": 1002,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "12",
+          "baslik": "Deng'in reformlarından bugüne",
+          "aciklama": "Reform ve açılma, Tiananmen, WTO, Xi Jinping dönemi ve Çin'in bugünkü dünyadaki yeri.",
+          "dosya": "ses/cin-tarihi/bolum-12.m4a",
+          "sure": 1236,
+          "eklenme": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "arap-tarihi",
+      "baslik": "Arap Tarihi",
+      "aciklama": "İslam öncesi Arabistan'dan günümüze Arap dünyasının siyasi ve toplumsal tarihi: vahiy ve fetihler, Emevîler ve Abbâsîler, Endülüs, Haçlılar ve Moğollar, Osmanlı dönemi, Nahda, bağımsızlıklar, petrol ve çağdaş Orta Doğu.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-28",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "İslam Öncesi Arabistan",
+          "aciklama": "Yarımadanın coğrafyası, Nabatîler, Himyerîler, Gassânîler ve Lahmîler, Mekke'nin ticaret ağı, şiir ve kabile hayatı",
+          "dosya": "ses/arap-tarihi/bolum-01.m4a",
+          "sure": 1564,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "02",
+          "baslik": "Hz. Muhammed Dönemi: Mekke ve Medine",
+          "aciklama": "Hz. Muhammed'in doğumu, ilk vahiy, Mekke'deki baskı, hicret, Bedir, Uhud, Hendek, Mekke'nin fethi ve vefat",
+          "dosya": "ses/arap-tarihi/bolum-02.m4a",
+          "sure": 1471,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "03",
+          "baslik": "Dört Halife ve Fetihler",
+          "aciklama": "Ebû Bekir'in seçimi ve Ridde savaşları, Ömer döneminde Yermük, Kadisiye ve Mısır, Osman'a karşı isyan, Ali ve Cemel-Sıffîn",
+          "dosya": "ses/arap-tarihi/bolum-03.m4a",
+          "sure": 1361,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "04",
+          "baslik": "Emeviler",
+          "aciklama": "Muâviye'nin saltanatı, Kerbelâ, Abdülmelik'in Araplaştırma reformları, Endülüs ve Orta Asya fetihleri, Emevî devletinin çöküşü",
+          "dosya": "ses/arap-tarihi/bolum-04.m4a",
+          "sure": 1067,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "05",
+          "baslik": "Abbâsîler I",
+          "aciklama": "Ebü'l-Abbas ve Mansûr, Bağdat'ın kuruluşu, Hârûn er-Reşîd, Bermekîler, Emîn-Me'mûn savaşı, Beytü'l-Hikme ve tercüme hareketi",
+          "dosya": "ses/arap-tarihi/bolum-05.m4a",
+          "sure": 1368,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "06",
+          "baslik": "Abbâsîler II",
+          "aciklama": "Türk muhafızlar ve Sâmerrâ, Mütevekkil'in öldürülmesi, Karmatîler, Büveyhîler, Fâtımîler, Selçuklular ve Bağdat'ın siyasi çözülmesi",
+          "dosya": "ses/arap-tarihi/bolum-06.m4a",
+          "sure": 1260,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "07",
+          "baslik": "Endülüs",
+          "aciklama": "Tarık b. Ziyâd'ın çıkarması, Emevî emirliği, Abdurrahman III ve halifelik, Kurtuba, Taife devletleri, Murâbıtlar, Muvahhidler, Gırnata ve 1492",
+          "dosya": "ses/arap-tarihi/bolum-07.m4a",
+          "sure": 1602,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "08",
+          "baslik": "Haçlılar ve Moğollar, Kudüs'ten Bağdat'a (1095-1260)",
+          "aciklama": "Clermont çağrısı, Kudüs'ün 1099'da düşüşü, Zengî ve Nûreddin, Selahaddin ve Hattîn, Üçüncü Haçlı Seferi, Moğol istilası, Bağdat 1258, Ayn Calût",
+          "dosya": "ses/arap-tarihi/bolum-08.m4a",
+          "sure": 1502,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "09",
+          "baslik": "Osmanlı Yönetiminde Arap Dünyası (1516-1800'ler)",
+          "aciklama": "Mercidabık ve Ridâniyye, Suriye ve Mısır'ın idaresi, Bağdat'ın fethi, Hicaz ve Yemen, Kuzey Afrika'da Cezayir ve Tunus, Vehhâbî hareketi",
+          "dosya": "ses/arap-tarihi/bolum-09.m4a",
+          "sure": 795,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "10",
+          "baslik": "Nahda, Arap Milliyetçiliği ve Yeni Harita (1798-1920'ler)",
+          "aciklama": "Napolyon'un Mısır seferi, Nahda ve matbaa, Tanzimat ve Arap aydınlar, Arap milliyetçiliği, 1916 Arap isyanı, Sykes-Picot, Balfour, manda yönetimleri",
+          "dosya": "ses/arap-tarihi/bolum-10.m4a",
+          "sure": 943,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "11",
+          "baslik": "Bağımsızlıklar ve Petrol Çağı (1932-1980)",
+          "aciklama": "Suudi Arabistan'ın kuruluşu ve petrol, 1948 savaşı ve Nekbe, Nasır ve Panarabizm, Cezayir savaşı, 1967 ve 1973 savaşları, petrol silahı, Lübnan iç savaşı",
+          "dosya": "ses/arap-tarihi/bolum-11.m4a",
+          "sure": 1954,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "12",
+          "baslik": "1979'dan Günümüze: Savaşlar, Ayaklanmalar ve Yeni Güç Merkezleri",
+          "aciklama": "1979'un dönüm noktaları, İran-Irak savaşı, Körfez Savaşı, 11 Eylül ve 2003 Irak işgali, Arap Baharı, Suriye ve Yemen savaşları, Abraham Anlaşmaları, 7 Ekim 2023 sonrası",
+          "dosya": "ses/arap-tarihi/bolum-12.m4a",
+          "sure": 1621,
+          "eklenme": "2026-12-28"
+        }
+      ]
+    },
     {
       "id": "amerika-tarihi",
       "baslik": "Amerika Tarihi",
@@ -153,6 +799,30 @@
           "dosya": "ses/dinler-tarihi/bolum-05.m4a",
           "sure": 1030,
           "eklenme": "2026-12-25"
+        },
+        {
+          "id": "06",
+          "baslik": "Hristiyanlık",
+          "aciklama": "İsa'nın dünyasından konsillere, Reform'a ve bugünün kiliselerine.",
+          "dosya": "ses/dinler-tarihi/bolum-06.m4a",
+          "sure": 1365,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "07",
+          "baslik": "İslam",
+          "aciklama": "Muhammed'in dünyası, Kuran, mezhepler, kelam ve tasavvuf.",
+          "dosya": "ses/dinler-tarihi/bolum-07.m4a",
+          "sure": 1721,
+          "eklenme": "2026-12-28"
+        },
+        {
+          "id": "08",
+          "baslik": "Yeni Hareketler ve Modern Dünyada Din",
+          "aciklama": "Yeni dinî hareketler, laikleşme, köktendincilik ve dinler arası diyalog.",
+          "dosya": "ses/dinler-tarihi/bolum-08.m4a",
+          "sure": 962,
+          "eklenme": "2026-12-28"
         }
       ]
     },
