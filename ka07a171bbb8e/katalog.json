@@ -1,7 +1,152 @@
 {
-  "surum": 16,
+  "surum": 17,
   "guncelleme": "2026-12-29",
   "seriler": [
+    {
+      "id": "turk-tarihi",
+      "baslik": "Türk Tarihi",
+      "aciklama": "Bozkırdaki ilk izlerden Türkiye Cumhuriyeti'ne Türk tarihini 30 bölümde anlatan sesli seri.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-29",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Türklerin Kökeni ve Bozkır Dünyası",
+          "aciklama": "Türk adının ilk izleri, Türkçenin kökeni tartışması, atlı göçebelik ve Tengri inancı.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-01.m4a",
+          "sure": 1569,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "02",
+          "baslik": "Asya Hun İmparatorluğu",
+          "aciklama": "Mete Han'ın kurduğu Asya Hun devleti, Çin ile heqin ve savaş ilişkisi, iç savaş ve bölünme.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-02.m4a",
+          "sure": 1586,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "03",
+          "baslik": "Avrupa Hunları",
+          "aciklama": "Hunların Avrupa'ya gelişi, Attila'nın yükselişi, Catalaunum ve Nedao ile imparatorluğun dağılması.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-03.m4a",
+          "sure": 1522,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "04",
+          "baslik": "Ak Hunlar, Avarlar ve Bozkırın Ara Dönemi",
+          "aciklama": "Rouranlar, Ak Hunlar ve Avarlar üzerinden bozkırın ara döneminin devletleri ve köken tartışmaları.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-04.m4a",
+          "sure": 1529,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "05",
+          "baslik": "I. Göktürk Kağanlığı",
+          "aciklama": "Bumin ve Istemi ile Türk adıyla kurulan ilk büyük bozkır devleti, Soğd ticareti ve diplomasi.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-05.m4a",
+          "sure": 976,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "06",
+          "baslik": "II. Göktürk Kağanlığı ve Orhun Yazıtları",
+          "aciklama": "Kutluk, Tonyukuk ve Bilge Kağan dönemi, Orhun Yazıtları ve yazının çözülüşü.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-06.m4a",
+          "sure": 1405,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "07",
+          "baslik": "Uygurlar",
+          "aciklama": "744'te kurulan Uygur Kağanlığı, Mani dininin kabulü, 840 çöküşü ve Koço ile Ganzhou Uygurları.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-07.m4a",
+          "sure": 1233,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "08",
+          "baslik": "Hazarlar ve Bulgarlar",
+          "aciklama": "Hazar Kağanlığı'nın çift krallığı ve Yahudiliği, Büyük Bulgaristan, Tuna ve İdil Bulgarları.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-08.m4a",
+          "sure": 1635,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "09",
+          "baslik": "Peçenekler, Oğuzlar ve Kıpçaklar",
+          "aciklama": "Peçeneklerin Bizans ve Rusya ile ilişkisi, Oğuz boyları ve Selçuklu hanedanının doğuşu, Kıpçakların batıya uzanışı.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-09.m4a",
+          "sure": 1160,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "10",
+          "baslik": "Türgişler, Karluklar ve İslam'a Giriş",
+          "aciklama": "Türgişler, 751 Talas Savaşı, gulam sistemi, Karahanlıların İslam'ı kabulü ve Türkçenin yazılı İslami eserleri.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-10.m4a",
+          "sure": 919,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "11",
+          "baslik": "Karahanlılar",
+          "aciklama": "İslamiyet'i kabul eden ilk büyük Türk devleti Karahanlıların kuruluşu, Satuk Buğra Han, Kaşgarlı Mahmud ve Kutadgu Bilig çağı.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-11.m4a",
+          "sure": 1469,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "12",
+          "baslik": "Gazneliler",
+          "aciklama": "Sebüktegin ve Gazneli Mahmud ile Hindistan seferleri, Firdevsi ve Biruni'nin çağı, Dandanakan'da gelen çöküş.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-12.m4a",
+          "sure": 1630,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "13",
+          "baslik": "Büyük Selçuklu Devleti I: Kuruluş ve Malazgirt",
+          "aciklama": "Selçuk Bey'den Tuğrul Bey'e, Dandanakan zaferinden Bağdat'a girişe ve Alparslan'ın Malazgirt zaferine uzanan kuruluş dönemi.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-13.m4a",
+          "sure": 1767,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "14",
+          "baslik": "Büyük Selçuklu II ve Harezmşahlar",
+          "aciklama": "Melikşah ve Nizamülmülk dönemi, Sencer'in saltanatı, Katvan yenilgisi, Harezmşahların yükselişi ve Moğol istilasıyla yıkılışı.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-14.m4a",
+          "sure": 1421,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "15",
+          "baslik": "Anadolu Selçuklu Devleti",
+          "aciklama": "Süleymanşah'tan Keykubad'a Anadolu'nun Türkleşmesi, Miryokefalon, Kösedağ yenilgisi ve Selçuklu şehir, ticaret ve kültür hayatı.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-15.m4a",
+          "sure": 1414,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "16",
+          "baslik": "Moğol Çağı Anadolu'su ve Beylikler",
+          "aciklama": "Moğol egemenliğindeki Anadolu, Selçuklu'nun çözülüşü ve Karamanoğulları, Germiyan, Aydın gibi beyliklerin yükselişi.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-16.m4a",
+          "sure": 1318,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "17",
+          "baslik": "Memlükler",
+          "aciklama": "Kölelikten sultanlığa yükselen Türk askerî elitinin Mısır ve Suriye'deki devleti, Ayn Calut, Baybars ve Osmanlı fethine kadar uzanan hikâyesi.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-17.m4a",
+          "sure": 913,
+          "eklenme": "2026-12-29"
+        }
+      ]
+    },
     {
       "id": "rus-tarihi",
       "baslik": "Rus Tarihi",
