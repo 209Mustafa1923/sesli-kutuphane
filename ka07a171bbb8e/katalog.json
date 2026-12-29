@@ -1,5 +1,5 @@
 {
-  "surum": 17,
+  "surum": 18,
   "guncelleme": "2026-12-29",
   "seriler": [
     {
@@ -143,6 +143,14 @@
           "aciklama": "Kölelikten sultanlığa yükselen Türk askerî elitinin Mısır ve Suriye'deki devleti, Ayn Calut, Baybars ve Osmanlı fethine kadar uzanan hikâyesi.",
           "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-17.m4a",
           "sure": 913,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "18",
+          "baslik": "Altın Orda ve Timur",
+          "aciklama": "Cuci ulusunun Altın Orda'ya dönüşmesi, Timur'un fetihleri, Ankara Savaşı ve Timurlu mirası.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-18.m4a",
+          "sure": 1685,
           "eklenme": "2026-12-29"
         }
       ]
