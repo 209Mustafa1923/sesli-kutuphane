@@ -1,7 +1,112 @@
 {
-  "surum": 15,
+  "surum": 16,
   "guncelleme": "2026-12-29",
   "seriler": [
+    {
+      "id": "rus-tarihi",
+      "baslik": "Rus Tarihi",
+      "aciklama": "Kiev Rus'undan 1991 sonrasına bin yıllık Rus tarihi: devlet, imparatorluk, devrim ve dağılma. Başlangıç seviyesi, 12 bölüm.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-29",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Doğu Slavları, Kiev Rus'u ve Hristiyanlaşma",
+          "aciklama": "Kiev Rus'unun doğuşu, Vladimir'in vaftizi ve Bizans mirası.",
+          "dosya": "ses/rus-tarihi/bolum-01.m4a",
+          "sure": 1707,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "02",
+          "baslik": "Moğollar, Altın Orda ve Moskova'nın Yükselişi",
+          "aciklama": "Moğol egemenliği altında Moskova'nın güç toplaması.",
+          "dosya": "ses/rus-tarihi/bolum-02.m4a",
+          "sure": 1971,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "03",
+          "baslik": "Korkunç İvan ve Karışıklık Dönemi",
+          "aciklama": "Çarlığın kuruluşu, Opriçnina ve Romanovlar'a giden kriz.",
+          "dosya": "ses/rus-tarihi/bolum-03.m4a",
+          "sure": 876,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "04",
+          "baslik": "Romanovlar ve Büyük Petro",
+          "aciklama": "Petro'nun reformları ve Rusya'nın imparatorluğa dönüşümü.",
+          "dosya": "ses/rus-tarihi/bolum-04.m4a",
+          "sure": 1126,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "05",
+          "baslik": "Büyük Katerina, Osmanlı Savaşları ve Karadeniz",
+          "aciklama": "Katerina dönemi, Osmanlı ile savaşlar ve Kırım'ın ilhakı.",
+          "dosya": "ses/rus-tarihi/bolum-05.m4a",
+          "sure": 1437,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "06",
+          "baslik": "Napolyon'un İşgali ve I. Aleksandr",
+          "aciklama": "1812 savaşı, Viyana düzeni ve Aralıkçılar'a giden yol.",
+          "dosya": "ses/rus-tarihi/bolum-06.m4a",
+          "sure": 992,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "07",
+          "baslik": "19. Yüzyıl: Serflik, Reformlar, Kafkasya ve Orta Asya",
+          "aciklama": "1861 reformu, Kırım Savaşı ve imparatorluğun genişlemesi.",
+          "dosya": "ses/rus-tarihi/bolum-07.m4a",
+          "sure": 1394,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "08",
+          "baslik": "1905 ve 1917 Devrimleri",
+          "aciklama": "Rus-Japon Savaşı'ndan Şubat ve Ekim devrimlerine.",
+          "dosya": "ses/rus-tarihi/bolum-08.m4a",
+          "sure": 1822,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "09",
+          "baslik": "Lenin, İç Savaş ve SSCB'nin Kuruluşu",
+          "aciklama": "Bolşeviklerin iktidarı, iç savaş, NEP ve Birliğin kuruluşu.",
+          "dosya": "ses/rus-tarihi/bolum-09.m4a",
+          "sure": 1101,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "10",
+          "baslik": "Stalin Dönemi ve II. Dünya Savaşı",
+          "aciklama": "Sanayileşme, büyük terör ve Büyük Vatan Savaşı.",
+          "dosya": "ses/rus-tarihi/bolum-10.m4a",
+          "sure": 1484,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "11",
+          "baslik": "Soğuk Savaş: Kruşçev'den Gorbaçov'a",
+          "aciklama": "Stalin sonrası dönem, Brejnev, Afganistan, glasnost ve perestroyka.",
+          "dosya": "ses/rus-tarihi/bolum-11.m4a",
+          "sure": 1012,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "12",
+          "baslik": "SSCB'nin Dağılması ve 1991 Sonrası Rusya",
+          "aciklama": "1991 çöküşü, Yeltsin yılları, Çeçenistan ve Putin dönemi.",
+          "dosya": "ses/rus-tarihi/bolum-12.m4a",
+          "sure": 1335,
+          "eklenme": "2026-12-29"
+        }
+      ]
+    },
     {
       "id": "roma-italya-tarihi",
       "baslik": "Roma ve İtalya Tarihi",
