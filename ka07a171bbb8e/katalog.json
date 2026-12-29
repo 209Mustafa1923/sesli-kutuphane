@@ -1,7 +1,128 @@
 {
-  "surum": 14,
-  "guncelleme": "2026-12-28",
+  "surum": 15,
+  "guncelleme": "2026-12-29",
   "seriler": [
+    {
+      "id": "roma-italya-tarihi",
+      "baslik": "Roma ve İtalya Tarihi",
+      "aciklama": "Etrüsklerden bugünün İtalya Cumhuriyeti'ne Roma ve İtalya tarihini anlatan 14 bölümlük sesli seri.",
+      "tur": "Sesli Seri",
+      "eklenme": "2026-12-29",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Etrüskler ve Roma'nın Kuruluşu",
+          "aciklama": "Etrüsk şehirleri, Roma'nın kuruluş efsanesi ile arkeolojinin ayrımı ve yedi tepenin ilk yüzyılları.",
+          "dosya": "ses/roma-italya-tarihi/bolum-01.m4a",
+          "sure": 1002,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "02",
+          "baslik": "Krallık ve Erken Cumhuriyet",
+          "aciklama": "Yedi kral geleneği, Cumhuriyet'in kuruluşu, patrici-pleb mücadelesi ve Galya felaketi.",
+          "dosya": "ses/roma-italya-tarihi/bolum-02.m4a",
+          "sure": 1323,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "03",
+          "baslik": "İtalya'nın Fethi",
+          "aciklama": "Latinlerden Samnitlere ve Pyrrhus'a Roma'nın yarımadayı konfederasyon sistemiyle birleştirmesi.",
+          "dosya": "ses/roma-italya-tarihi/bolum-03.m4a",
+          "sure": 1570,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "04",
+          "baslik": "Kartaca ve Pön Savaşları",
+          "aciklama": "Roma ile Kartaca'nın Akdeniz'in hâkimiyeti için verdiği üç savaş, Hannibal ve Zama.",
+          "dosya": "ses/roma-italya-tarihi/bolum-04.m4a",
+          "sure": 1384,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "05",
+          "baslik": "Doğu'ya Yayılma ve Gracchus Kardeşler",
+          "aciklama": "Doğu fetihleri, toprak sorunu ve Gracchus kardeşlerin reform girişimlerinin şiddetle bitmesi.",
+          "dosya": "ses/roma-italya-tarihi/bolum-05.m4a",
+          "sure": 1577,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "06",
+          "baslik": "Marius, Sulla, Pompeius ve Sezar",
+          "aciklama": "Ordunun kişiselleşmesi, Sulla, Spartacus, Pompeius, Sezar ve Cumhuriyet'in çöküşü.",
+          "dosya": "ses/roma-italya-tarihi/bolum-06.m4a",
+          "sure": 1557,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "07",
+          "baslik": "Augustus ve Principatus",
+          "aciklama": "Octavianus'tan Augustus'a: Principatus'un kuruluşu, Pax Romana ve yeni düzenin kurumları.",
+          "dosya": "ses/roma-italya-tarihi/bolum-07.m4a",
+          "sure": 1248,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "08",
+          "baslik": "Julius-Claudiuslardan Antoninlere: İmparatorluğun Altın Yüzyılları",
+          "aciklama": "Neron'dan Marcus Aurelius'a imparatorluğun zirvesi, Vezüv, Kolezyum ve Beş İyi İmparator.",
+          "dosya": "ses/roma-italya-tarihi/bolum-08.m4a",
+          "sure": 1686,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "09",
+          "baslik": "Üçüncü Yüzyıl Krizi, Diocletianus ve Konstantin",
+          "aciklama": "Asker imparatorlar krizi, Diocletianus'un düzeni, Konstantin ve Hristiyanlığın yükselişi.",
+          "dosya": "ses/roma-italya-tarihi/bolum-09.m4a",
+          "sure": 1357,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "10",
+          "baslik": "Batı Roma'nın Çöküşü: Alarik'ten Odoakar'a",
+          "aciklama": "Gotlar, Vandallar, Hunlar ve 476: Batı'nın çöküşü ile 'çöküş mü dönüşüm mü' tartışması.",
+          "dosya": "ses/roma-italya-tarihi/bolum-10.m4a",
+          "sure": 1502,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "11",
+          "baslik": "Ortaçağ İtalyası: Lombardlar, Papalık ve Şehir Cumhuriyetleri",
+          "aciklama": "Ostrogotlar ve Lombardlardan papalığa, Venedik ve Cenova'ya ortaçağ yarımadasının mozaiği.",
+          "dosya": "ses/roma-italya-tarihi/bolum-11.m4a",
+          "sure": 1281,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "12",
+          "baslik": "Rönesans İtalyası ve Yabancı Egemenlik",
+          "aciklama": "Lodi barışından 1494 işgaline, Machiavelli'den 1527 yağmasına parçalı İtalya ve yabancı egemenlik.",
+          "dosya": "ses/roma-italya-tarihi/bolum-12.m4a",
+          "sure": 1421,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "13",
+          "baslik": "Risorgimento ve Birleşme",
+          "aciklama": "Napolyon sonrası uyanıştan Cavour, Mazzini ve Garibaldi'ye 1861 birleşmesi ve sonrası.",
+          "dosya": "ses/roma-italya-tarihi/bolum-13.m4a",
+          "sure": 1080,
+          "eklenme": "2026-12-29"
+        },
+        {
+          "id": "14",
+          "baslik": "Mussolini, Savaş, Cumhuriyet ve Bugünün İtalya'sı",
+          "aciklama": "Faşizm, iki dünya savaşı, Direniş, 1946 cumhuriyeti ve bugünün İtalya'sı.",
+          "dosya": "ses/roma-italya-tarihi/bolum-14.m4a",
+          "sure": 1257,
+          "eklenme": "2026-12-29"
+        }
+      ]
+    },
     {
       "id": "avrupa-tarihi",
       "baslik": "Avrupa Tarihi",
