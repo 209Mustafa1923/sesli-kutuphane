@@ -1,5 +1,5 @@
 {
-  "surum": 23,
+  "surum": 24,
   "guncelleme": "2026-12-31",
   "seriler": [
     {
@@ -191,6 +191,14 @@
           "aciklama": "II. Bayezid, Yavuz Selim ve Kanuni dönemleriyle imparatorluğun üç kıtaya yayılan yükselişi.",
           "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-23.m4a",
           "sure": 1431,
+          "eklenme": "2026-12-31"
+        },
+        {
+          "id": "24",
+          "baslik": "Klasik Düzen ve Dönüşüm",
+          "aciklama": "17. yüzyılda Celali isyanları, saray siyaseti, Köprülüler, Viyana 1683 ve Karlofça'ya uzanan dönüşüm.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-24.m4a",
+          "sure": 1249,
           "eklenme": "2026-12-31"
         }
       ]
