@@ -1,5 +1,5 @@
 {
-  "surum": 24,
+  "surum": 25,
   "guncelleme": "2026-12-31",
   "seriler": [
     {
@@ -199,6 +199,14 @@
           "aciklama": "17. yüzyılda Celali isyanları, saray siyaseti, Köprülüler, Viyana 1683 ve Karlofça'ya uzanan dönüşüm.",
           "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-24.m4a",
           "sure": 1249,
+          "eklenme": "2026-12-31"
+        },
+        {
+          "id": "25",
+          "baslik": "Uzun 18. Yüzyıl",
+          "aciklama": "Lale Devri'nden III. Selim, Mehmed Ali ve II. Mahmud'un reformlarına uzanan savaş, değişim ve yenilenme çağı.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-25.m4a",
+          "sure": 1529,
           "eklenme": "2026-12-31"
         }
       ]
