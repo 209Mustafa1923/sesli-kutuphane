@@ -1,5 +1,5 @@
 {
-  "surum": 19,
+  "surum": 20,
   "guncelleme": "2026-12-31",
   "seriler": [
     {
@@ -159,6 +159,14 @@
           "aciklama": "Timur sonrası Türkmen devletleri, Uzun Hasan ve Otlukbeli, Safevi tarikatından Şah İsmail'in devletine ve Kızılbaş dünyasına.",
           "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-19.m4a",
           "sure": 908,
+          "eklenme": "2026-12-31"
+        },
+        {
+          "id": "20",
+          "baslik": "Babürlüler ve Hanlıklar",
+          "aciklama": "Babür'ün Hindistan'daki imparatorluğu ve Baburname ile Kazan, Astrahan, Sibir ve Kırım hanlıklarının Rus genişlemesi karşısındaki sonu.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-20.m4a",
+          "sure": 1727,
           "eklenme": "2026-12-31"
         }
       ]
