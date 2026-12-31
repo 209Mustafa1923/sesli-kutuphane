@@ -1,5 +1,5 @@
 {
-  "surum": 21,
+  "surum": 22,
   "guncelleme": "2026-12-31",
   "seriler": [
     {
@@ -175,6 +175,14 @@
           "aciklama": "Beylikten devlete: Osman Gazi'den Yıldırım Bayezid ve Ankara bozgununa kadar ilk yüzyıl.",
           "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-21.m4a",
           "sure": 1614,
+          "eklenme": "2026-12-31"
+        },
+        {
+          "id": "22",
+          "baslik": "Fetret Devri ve İstanbul'un Fethi",
+          "aciklama": "Ankara sonrası Fetret, yeniden toparlanma ve 1453'te İstanbul'un fethi ile Fatih dönemi.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-22.m4a",
+          "sure": 1191,
           "eklenme": "2026-12-31"
         }
       ]
