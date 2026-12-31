@@ -1,6 +1,6 @@
 {
-  "surum": 18,
-  "guncelleme": "2026-12-29",
+  "surum": 19,
+  "guncelleme": "2026-12-31",
   "seriler": [
     {
       "id": "turk-tarihi",
@@ -152,6 +152,14 @@
           "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-18.m4a",
           "sure": 1685,
           "eklenme": "2026-12-29"
+        },
+        {
+          "id": "19",
+          "baslik": "Karakoyunlu, Akkoyunlu ve Safeviler",
+          "aciklama": "Timur sonrası Türkmen devletleri, Uzun Hasan ve Otlukbeli, Safevi tarikatından Şah İsmail'in devletine ve Kızılbaş dünyasına.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-19.m4a",
+          "sure": 908,
+          "eklenme": "2026-12-31"
         }
       ]
     },
