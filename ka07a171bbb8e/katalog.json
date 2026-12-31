@@ -1,5 +1,5 @@
 {
-  "surum": 26,
+  "surum": 27,
   "guncelleme": "2026-12-31",
   "seriler": [
     {
@@ -215,6 +215,14 @@
           "aciklama": "Gülhane Fermanı'ndan Islahat, Kanun-i Esasi, II. Abdülhamid dönemi ve 1908 Devrimi'ne reform yılları.",
           "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-26.m4a",
           "sure": 1436,
+          "eklenme": "2026-12-31"
+        },
+        {
+          "id": "27",
+          "baslik": "Son Yıllar: Savaşlar ve Yıkım",
+          "aciklama": "Meşrutiyet sonrası siyaset, Balkan Savaşları, Birinci Dünya Savaşı ve Mondros'a giden yol.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-27.m4a",
+          "sure": 1048,
           "eklenme": "2026-12-31"
         }
       ]
