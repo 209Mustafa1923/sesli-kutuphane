@@ -1,5 +1,5 @@
 {
-  "surum": 28,
+  "surum": 29,
   "guncelleme": "2026-12-31",
   "seriler": [
     {
@@ -231,6 +231,14 @@
           "aciklama": "1919'da Samsun'dan Lozan'a: kurtuluş savaşı, TBMM'nin açılması ve yeni devletin diplomatik zaferi.",
           "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-28.m4a",
           "sure": 1481,
+          "eklenme": "2026-12-31"
+        },
+        {
+          "id": "29",
+          "baslik": "Cumhuriyet: 1923'ten Bugüne",
+          "aciklama": "Cumhuriyet'in ilanı, devrimler, çok partili hayat, darbeler ve 2000'ler sonrası Türkiye'nin yakın tarihi.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-29.m4a",
+          "sure": 1393,
           "eklenme": "2026-12-31"
         }
       ]
