@@ -1,5 +1,5 @@
 {
-  "surum": 25,
+  "surum": 26,
   "guncelleme": "2026-12-31",
   "seriler": [
     {
@@ -207,6 +207,14 @@
           "aciklama": "Lale Devri'nden III. Selim, Mehmed Ali ve II. Mahmud'un reformlarına uzanan savaş, değişim ve yenilenme çağı.",
           "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-25.m4a",
           "sure": 1529,
+          "eklenme": "2026-12-31"
+        },
+        {
+          "id": "26",
+          "baslik": "Tanzimat ve Meşrutiyet",
+          "aciklama": "Gülhane Fermanı'ndan Islahat, Kanun-i Esasi, II. Abdülhamid dönemi ve 1908 Devrimi'ne reform yılları.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/turk-tarihi/bolum-26.m4a",
+          "sure": 1436,
           "eklenme": "2026-12-31"
         }
       ]
