@@ -1,5 +1,5 @@
 {
-  "surum": 32,
+  "surum": 33,
   "guncelleme": "2027-01-01",
   "seriler": [
     {
@@ -79,6 +79,22 @@
           "aciklama": "Buhar, kömür ve fabrikaların toplumu dönüştürmesi.",
           "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-09.m4a",
           "sure": 733,
+          "eklenme": "2027-01-01"
+        },
+        {
+          "id": "10",
+          "baslik": "Viktorya Dönemi ve İmparatorluk",
+          "aciklama": "Viktorya çağında refah, reform ve dünya imparatorluğu.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-10.m4a",
+          "sure": 1524,
+          "eklenme": "2027-01-01"
+        },
+        {
+          "id": "11",
+          "baslik": "İki Dünya Savaşı",
+          "aciklama": "Siperlerden Blitz'e iki savaşın ülkeyi dönüştürmesi.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-11.m4a",
+          "sure": 1261,
           "eklenme": "2027-01-01"
         }
       ]
