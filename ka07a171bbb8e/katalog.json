@@ -1,5 +1,5 @@
 {
-  "surum": 33,
+  "surum": 34,
   "guncelleme": "2027-01-01",
   "seriler": [
     {
@@ -95,6 +95,14 @@
           "aciklama": "Siperlerden Blitz'e iki savaşın ülkeyi dönüştürmesi.",
           "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-11.m4a",
           "sure": 1261,
+          "eklenme": "2027-01-01"
+        },
+        {
+          "id": "12",
+          "baslik": "İmparatorluğun Çözülüşü, Refah Devleti, AB ve Brexit",
+          "aciklama": "Refah devletinden imparatorluğun sonuna, AB üyeliğinden Brexit'e.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-12.m4a",
+          "sure": 1420,
           "eklenme": "2027-01-01"
         }
       ]
