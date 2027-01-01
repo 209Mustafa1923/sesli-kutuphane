@@ -1,5 +1,5 @@
 {
-  "surum": 31,
+  "surum": 32,
   "guncelleme": "2027-01-01",
   "seriler": [
     {
@@ -71,6 +71,14 @@
           "aciklama": "İskoçya ve İrlanda ile birleşmeler ve bunların bedeli.",
           "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-08.m4a",
           "sure": 1535,
+          "eklenme": "2027-01-01"
+        },
+        {
+          "id": "09",
+          "baslik": "Sanayi Devrimi",
+          "aciklama": "Buhar, kömür ve fabrikaların toplumu dönüştürmesi.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-09.m4a",
+          "sure": 733,
           "eklenme": "2027-01-01"
         }
       ]
