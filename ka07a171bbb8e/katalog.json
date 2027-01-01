@@ -1,7 +1,80 @@
 {
-  "surum": 30,
-  "guncelleme": "2026-12-31",
+  "surum": 31,
+  "guncelleme": "2027-01-01",
   "seriler": [
+    {
+      "id": "ingiltere-tarihi",
+      "baslik": "İngiltere Tarihi",
+      "aciklama": "Taş Çağı'ndan Brexit'e Britanya adalarının tarihi: Romalılar, Normanlar, parlamento, imparatorluk ve modern Birleşik Krallık.",
+      "tur": "Sesli Seri",
+      "eklenme": "2027-01-01",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Taş Çağından Roma Britanyası'na",
+          "aciklama": "Taş Çağı'ndan Roma'nın adayı terk edişine ilk Britanya.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-01.m4a",
+          "sure": 1170,
+          "eklenme": "2027-01-01"
+        },
+        {
+          "id": "02",
+          "baslik": "Anglo-Saksonlar ve Vikingler",
+          "aciklama": "Anglo-Saksonların yerleşimi, Hristiyanlaşma ve Viking akınları.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-02.m4a",
+          "sure": 1606,
+          "eklenme": "2027-01-01"
+        },
+        {
+          "id": "03",
+          "baslik": "1066 Norman Fethi",
+          "aciklama": "Hastings ve Norman yönetiminin İngiltere'yi dönüştürmesi.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-03.m4a",
+          "sure": 998,
+          "eklenme": "2027-01-01"
+        },
+        {
+          "id": "04",
+          "baslik": "Plantagenetler, Magna Carta ve Parlamentonun Doğuşu",
+          "aciklama": "Kral gücünün sınırlanması ve parlamentonun doğuşu.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-04.m4a",
+          "sure": 1519,
+          "eklenme": "2027-01-01"
+        },
+        {
+          "id": "05",
+          "baslik": "Yüz Yıl Savaşı ve Güller Savaşı",
+          "aciklama": "Fransa ile uzun savaş ve taht için iç çekişme.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-05.m4a",
+          "sure": 932,
+          "eklenme": "2027-01-01"
+        },
+        {
+          "id": "06",
+          "baslik": "Tudorlar: VIII. Henry, Reform ve I. Elizabeth",
+          "aciklama": "Kilise'den kopuş, Reform ve Elizabeth'in altın çağı.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-06.m4a",
+          "sure": 1391,
+          "eklenme": "2027-01-01"
+        },
+        {
+          "id": "07",
+          "baslik": "Stuartlar, İç Savaş, Cromwell ve Şanlı Devrim",
+          "aciklama": "Kral ile Parlamento çatışması, cumhuriyet deneyi ve 1688.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-07.m4a",
+          "sure": 1339,
+          "eklenme": "2027-01-01"
+        },
+        {
+          "id": "08",
+          "baslik": "Birleşik Krallık'ın Oluşumu: İskoçya ve İrlanda",
+          "aciklama": "İskoçya ve İrlanda ile birleşmeler ve bunların bedeli.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/ingiltere-tarihi/bolum-08.m4a",
+          "sure": 1535,
+          "eklenme": "2027-01-01"
+        }
+      ]
+    },
     {
       "id": "turk-tarihi",
       "baslik": "Türk Tarihi",
