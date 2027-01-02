@@ -1,7 +1,80 @@
 {
-  "surum": 34,
-  "guncelleme": "2027-01-01",
+  "surum": 35,
+  "guncelleme": "2027-01-02",
   "seriler": [
+    {
+      "id": "insanlik-tarihi",
+      "baslik": "İnsanlık Tarihi",
+      "aciklama": "İnsanın evriminden dijital çağa ve yapay zekâya, sekiz bölümde sade bir insanlık tarihi.",
+      "tur": "Sesli Seri",
+      "eklenme": "2027-01-02",
+      "bolumler": [
+        {
+          "id": "01",
+          "baslik": "Evrim, Homo sapiens ve Avcı-Toplayıcılar",
+          "aciklama": "İnsanın evrimi, ateş, dil ve avcı-toplayıcı hayat.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/insanlik-tarihi/bolum-01.m4a",
+          "sure": 1574,
+          "eklenme": "2027-01-02"
+        },
+        {
+          "id": "02",
+          "baslik": "Tarım Devrimi, Göbeklitepe, Çatalhöyük",
+          "aciklama": "Yerleşik hayata geçiş ve ilk köyler.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/insanlik-tarihi/bolum-02.m4a",
+          "sure": 1848,
+          "eklenme": "2027-01-02"
+        },
+        {
+          "id": "03",
+          "baslik": "İlk Şehirler ve Yazı: Sümer ve Mısır",
+          "aciklama": "Şehirlerin, devletin ve yazının doğuşu.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/insanlik-tarihi/bolum-03.m4a",
+          "sure": 1010,
+          "eklenme": "2027-01-02"
+        },
+        {
+          "id": "04",
+          "baslik": "Antik İmparatorluklar",
+          "aciklama": "Pers, Roma, Çin ve Hindistan imparatorlukları ile İpek Yolu.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/insanlik-tarihi/bolum-04.m4a",
+          "sure": 1248,
+          "eklenme": "2027-01-02"
+        },
+        {
+          "id": "05",
+          "baslik": "Orta Çağ ve Osmanlı'nın Doğuşu",
+          "aciklama": "İslam medeniyeti, Avrupa, Moğollar ve Osmanlı'nın başlangıcı.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/insanlik-tarihi/bolum-05.m4a",
+          "sure": 1487,
+          "eklenme": "2027-01-02"
+        },
+        {
+          "id": "06",
+          "baslik": "Matbaa, Rönesans ve Keşifler Çağı",
+          "aciklama": "Matbaanın yayılışı, Rönesans ve okyanus yolculukları.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/insanlik-tarihi/bolum-06.m4a",
+          "sure": 1436,
+          "eklenme": "2027-01-02"
+        },
+        {
+          "id": "07",
+          "baslik": "Aydınlanma ve Sanayi Devrimi",
+          "aciklama": "Akıl çağı, devrimler ve fabrikaların doğuşu.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/insanlik-tarihi/bolum-07.m4a",
+          "sure": 1544,
+          "eklenme": "2027-01-02"
+        },
+        {
+          "id": "08",
+          "baslik": "Yirminci Yüzyıl ve Dijital Çağ",
+          "aciklama": "Dünya savaşları, Soğuk Savaş, internet ve yapay zekâ.",
+          "dosya": "https://209mustafa1923.github.io/sesli-kutuphane-2/ses/insanlik-tarihi/bolum-08.m4a",
+          "sure": 1425,
+          "eklenme": "2027-01-02"
+        }
+      ]
+    },
     {
       "id": "ingiltere-tarihi",
       "baslik": "İngiltere Tarihi",
